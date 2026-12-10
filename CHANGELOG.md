@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.22](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.21...v1.1.22) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency helm to v4.3.3 ([#495](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/495)) ([9bd6597](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/9bd6597c4305b11cad883a2c7f92fc35e46232a0))
+
 ## [1.1.21](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.20...v1.1.21) (2026-12-09)
 
 
