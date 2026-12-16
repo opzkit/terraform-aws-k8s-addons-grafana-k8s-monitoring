@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.22](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.21...v1.1.22) (2026-12-16)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency helm to v4.3.3 ([#495](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/495)) ([9bd6597](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/9bd6597c4305b11cad883a2c7f92fc35e46232a0))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#497](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/497)) ([80280a0](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/80280a03871408fdaf25912fe2699569918b9c35))
+* **deps:** update Grafana K8s Monitoring version to 4.6.4 ([#499](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/499)) ([ebc3f9b](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/ebc3f9b32b264b16fb3667bb64bcd2475995c9c3))
+* **deps:** update pre-commit hook antonbabenko/pre-commit-terraform to v1.110.0 ([#498](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/498)) ([d09c3b6](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/d09c3b630d2fa30204385180eca26f70532e675c))
+* **deps:** update Prometheus Operator CRDs to v0.96.0 ([#500](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/500)) ([3a0cc38](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/3a0cc387a0f8b935710b9bb2a1863873cf03cd45))
+
 ## [1.1.21](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.20...v1.1.21) (2026-12-09)
 
 
