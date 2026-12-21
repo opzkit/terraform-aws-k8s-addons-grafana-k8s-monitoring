@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.23](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.22...v1.1.23) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* **deps:** update actions/create-github-app-token digest to acaece7 ([#503](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/503)) ([e45df22](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/e45df2221503db48f23f1be24306498e118dbd9c))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([#504](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/504)) ([a82ff15](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/a82ff15fbaea0f952e7ce956723e60ecfad7d6c7))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#501](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/issues/501)) ([dddf996](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/commit/dddf996ea416425e7aca65da68d0400b2f1d6bf4))
+
 ## [1.1.22](https://github.com/opzkit/terraform-aws-k8s-addons-grafana-k8s-monitoring/compare/v1.1.21...v1.1.22) (2026-12-16)
 
 
